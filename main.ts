@@ -39,4 +39,4 @@ if (picture.length > 1048576) {
 const outputFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputFolder, { recursive: true });
 copyFileSync(picturePath, join(outputFolder, "entry.png"));
-console.log(`corgi astronaut ready: ${width}x${height} PNG, ${picture.length} bytes, halo intact`);
+console.log(`corgi astronaut ready: ${width}x${height} PNG, ${picture.length} bytes, halo intact, duck witnessed`);
